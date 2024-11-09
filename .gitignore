@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# raw options data (~1 GB)
+OptionsSPY.csv
+
+# large derived equity curves (regenerable)
+leap_equity.csv
+leap_trades.csv
